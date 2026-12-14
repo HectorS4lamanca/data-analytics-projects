@@ -1,0 +1,10 @@
+# Original course files (renamed copies live in the folders)
+/*.ipynb
+
+# Datasets are not published
+*.xlsx
+*.zip
+data/
+!orange-iris-classification/Iris.csv
+
+.ipynb_checkpoints/
